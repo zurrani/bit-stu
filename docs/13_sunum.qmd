@@ -390,7 +390,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="C" data-explain="Sunucu görünümünde dinleyici yalnızca slaytı görür; konuşmacı kendi ekranında notlarını, sıradaki slaytı ve süreyi görür. Notları okumak için değil, yolu bulmak için kullanılır."}
+::: {.quiz-q data-id="BIT-91.13-101" data-answer="C" data-explain="Sunucu görünümünde dinleyici yalnızca slaytı görür; konuşmacı kendi ekranında notlarını, sıradaki slaytı ve süreyi görür. Notları okumak için değil, yolu bulmak için kullanılır."}
 **1.** Sunucu görünümü (presenter view) ne sağlar?
 
 - A\) Dinleyicilerin slaytları kendi telefonlarından eşzamanlı izlemesini
@@ -400,7 +400,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Slaytlardaki yazım hatalarının kendiliğinden düzeltilmesini
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Slayt ana şablonu bütün düzenlerin ve slaytların ortak görünümünü belirler; logoyu orada bir kez değiştirmek bütün slaytlara yansır. Slayt slayt değiştirmek hem zaman alır hem tutarsızlık yaratır."}
+::: {.quiz-q data-id="BIT-91.13-102" data-answer="E" data-explain="Slayt ana şablonu bütün düzenlerin ve slaytların ortak görünümünü belirler; logoyu orada bir kez değiştirmek bütün slaytlara yansır. Slayt slayt değiştirmek hem zaman alır hem tutarsızlık yaratır."}
 **2.** 40 slaytlık bir sunumdaki eski logoyu her slaytta yenisiyle değiştirmek istiyorsun. En doğru yol hangisidir?
 
 - A\) Her slaytı açıp logoyu tek tek silmek ve yenisini eklemek
@@ -410,7 +410,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Logoyu slayt ana şablonunda bir kez değiştirmek
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Yönetici ve karar odaklı dinleyici sonucu ve gerekeni ister; öneriyi başa almak, dinleyicinin neyi neden dinlediğini baştan bilmesini sağlar. Ayrıntı ve yöntem sorulursa ek slayttadır."}
+::: {.quiz-q data-id="BIT-91.13-103" data-answer="E" data-explain="Yönetici ve karar odaklı dinleyici sonucu ve gerekeni ister; öneriyi başa almak, dinleyicinin neyi neden dinlediğini baştan bilmesini sağlar. Ayrıntı ve yöntem sorulursa ek slayttadır."}
 **3.** Bütçeyi onaylayacak üç yöneticiye beş dakikalık bir sunum yapacaksın. Sunumun açılışı için en uygun seçenek hangisidir?
 
 - A\) Dinleyicinin ilgisini çekmek için konuyla ilgisiz bir video göstermek
@@ -420,7 +420,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Önerini ve maliyetini ilk slaytta söylemek, kanıtı ardından göstermek
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Yalnızca sunum penceresini paylaşmak ve bildirimleri kapatmak, ekrana düşebilecek kişisel mesajları ve ilgisiz pencereleri dinleyiciden korur. Bütün ekranı paylaşmak mahremiyet riskidir."}
+::: {.quiz-q data-id="BIT-91.13-104" data-answer="B" data-explain="Yalnızca sunum penceresini paylaşmak ve bildirimleri kapatmak, ekrana düşebilecek kişisel mesajları ve ilgisiz pencereleri dinleyiciden korur. Bütün ekranı paylaşmak mahremiyet riskidir."}
 **4.** Çevrim içi bir toplantıda sunum yapacaksın. Ekranını paylaşmadan önce en önemli adım hangisidir?
 
 - A\) Kamerayı kapatıp yalnızca sesle konuşmaya karar vermek
@@ -430,7 +430,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Sunumu paylaşmak yerine slaytları tek tek fotoğraflayıp göndermek
 :::
 
-::: {.quiz-q data-answer="D" data-explain="YZ'nin eklediği bir istatistiğin kaynağı bulunamıyorsa uydurma olabilir. Sayı doğrulanamadıysa sunumdan çıkarılır ya da gerçek bir kaynaktan bulunan doğru sayıyla değiştirilir; YZ kullanımı beyan edilir."}
+::: {.quiz-q data-id="BIT-91.13-105" data-answer="D" data-explain="YZ'nin eklediği bir istatistiğin kaynağı bulunamıyorsa uydurma olabilir. Sayı doğrulanamadıysa sunumdan çıkarılır ya da gerçek bir kaynaktan bulunan doğru sayıyla değiştirilir; YZ kullanımı beyan edilir."}
 **5.** Bir YZ aracıyla hazırladığın sunumda, aracın eklediği "Öğrencilerin %72'si sunum kaygısı yaşıyor" cümlesi var; kaynak gösterilmemiş ve aradığında bu sayıyı hiçbir yerde bulamıyorsun. Ne yapmalısın?
 
 - A\) Sayıyı bırakmak; YZ'nin bilgisi geniş olduğu için büyük olasılıkla doğrudur

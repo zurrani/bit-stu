@@ -335,7 +335,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="D" data-explain="Dolar işareti sütunu ve satırı sabitler; formül nereye kopyalanırsa kopyalansın B7'ye bakar. Yalnızca satırı ya da yalnızca sütunu sabitleyen başvuru karma başvurudur."}
+::: {.quiz-q data-id="BIT-91.12-101" data-answer="D" data-explain="Dolar işareti sütunu ve satırı sabitler; formül nereye kopyalanırsa kopyalansın B7'ye bakar. Yalnızca satırı ya da yalnızca sütunu sabitleyen başvuru karma başvurudur."}
 **1.** Bir formüldeki `$B$7` başvurusu ne anlama gelir?
 
 - A\) B7 hücresinin değeri para birimi biçiminde gösterilir.
@@ -345,7 +345,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) B7'deki değer formülde yuvarlanarak kullanılır.
 :::
 
-::: {.quiz-q data-answer="A" data-explain="#SAYI/0! sıfıra bölme hatasıdır; bölen hücre boş ya da sıfırdır. Sık nedeni, mutlak olması gereken bir başvurunun kopyalanınca boş bir hücreye kaymasıdır."}
+::: {.quiz-q data-id="BIT-91.12-102" data-answer="A" data-explain="#SAYI/0! sıfıra bölme hatasıdır; bölen hücre boş ya da sıfırdır. Sık nedeni, mutlak olması gereken bir başvurunun kopyalanınca boş bir hücreye kaymasıdır."}
 **2.** Bir hücrede `#SAYI/0!` görüyorsun. Bu hata neyi gösterir?
 
 - A\) Formül bir sayıyı sıfıra ya da boş bir hücreye bölmeye çalışıyor.
@@ -355,7 +355,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Formülün baktığı satır ya da sütun silinmiş.
 :::
 
-::: {.quiz-q data-answer="C" data-explain="Zamanla değişimi göstermek için çizgi grafik kullanılır. Pasta grafik parça-bütün ilişkisi, dağılım grafiği iki değişken arasındaki ilişki içindir."}
+::: {.quiz-q data-id="BIT-91.12-103" data-answer="C" data-explain="Zamanla değişimi göstermek için çizgi grafik kullanılır. Pasta grafik parça-bütün ilişkisi, dağılım grafiği iki değişken arasındaki ilişki içindir."}
 **3.** Son on iki ayda aylık telefon faturanın nasıl değiştiğini göstermek istiyorsun. En uygun grafik hangisidir?
 
 - A\) On iki dilimli bir pasta grafik
@@ -365,7 +365,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Faturayı kişi sayısıyla karşılaştıran bir dağılım grafiği
 :::
 
-::: {.quiz-q data-answer="C" data-explain="Birkaç çok uzun arıza ortalamayı yukarı çeker; 'tipik' süre için ortanca daha dürüst bir ölçüdür. Aykırı değerler silinmez, yorumda belirtilir."}
+::: {.quiz-q data-id="BIT-91.12-104" data-answer="C" data-explain="Birkaç çok uzun arıza ortalamayı yukarı çeker; 'tipik' süre için ortanca daha dürüst bir ölçüdür. Aykırı değerler silinmez, yorumda belirtilir."}
 **4.** Yirmi arızanın on dokuzu 2 ile 10 saat arasında çözülmüş, biri ise 300 saat sürmüş. "Bir arıza tipik olarak ne kadar sürede çözülüyor?" sorusu için hangisi daha uygundur?
 
 - A\) Ortalama; çünkü bütün değerleri hesaba katan tek ölçü odur
@@ -375,7 +375,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) 300 saatlik kaydı silip kalanların ortalaması
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Sonucu elle bilinen bir kontrol, bir sınır durumu (tam 48 saat) ve boş hücre, formülün hem doğru koşulu hem doğru aralığı kullandığını sınar. Hata vermemesi ya da YZ'nin emin konuşması doğruluğun kanıtı değildir."}
+::: {.quiz-q data-id="BIT-91.12-105" data-answer="E" data-explain="Sonucu elle bilinen bir kontrol, bir sınır durumu (tam 48 saat) ve boş hücre, formülün hem doğru koşulu hem doğru aralığı kullandığını sınar. Hata vermemesi ya da YZ'nin emin konuşması doğruluğun kanıtı değildir."}
 **5.** Bir YZ asistanı, çözüm süresi 48 saatten uzun olan kayıtları sayan bir formül önerdi. Formülü raporunda kullanmadan önce hangi sınama en güvenilirdir?
 
 - A\) Formülün hata vermediğini görmek ve doğrudan kullanmak

@@ -390,7 +390,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="C" data-explain="İşletim sistemi süreç, bellek, dosya, giriş-çıkış ve güvenliği yöneten yazılımdır."}
+::: {.quiz-q data-id="BIT-91.3-101" data-answer="C" data-explain="İşletim sistemi süreç, bellek, dosya, giriş-çıkış ve güvenliği yöneten yazılımdır."}
 **1.** Donanım ile kullanıcı ve uygulamalar arasında kaynakları yöneten yazılım hangisidir?
 
 - A\) Aygıt sürücüsü
@@ -400,7 +400,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Kelime işlemci
 :::
 
-::: {.quiz-q data-answer="B" data-explain="3-2-1'in 1'i, kopyalardan birinin farklı bir yerde, örneğin bulutta durmasıdır."}
+::: {.quiz-q data-id="BIT-91.3-102" data-answer="B" data-explain="3-2-1'in 1'i, kopyalardan birinin farklı bir yerde, örneğin bulutta durmasıdır."}
 **2.** 3-2-1 yedekleme kuralındaki "1" neyi anlatır?
 
 - A\) Günde bir kez yedek alınmasını
@@ -410,7 +410,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Yedeğin bir yıl saklanmasını
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Uzantılar gizliyken .exe görünmez; dosya belge değil programdır. Açmadan uzantıları görünür yapıp dosyayı silmek ya da bildirmek gerekir."}
+::: {.quiz-q data-id="BIT-91.3-103" data-answer="B" data-explain="Uzantılar gizliyken .exe görünmez; dosya belge değil programdır. Açmadan uzantıları görünür yapıp dosyayı silmek ya da bildirmek gerekir."}
 **3.** E-postadan gelen "fatura.pdf.exe" dosyası, uzantılar gizliyken nasıl görünür ve ne yapmalısın?
 
 - A\) "fatura.exe" görünür; açmak güvenlidir.
@@ -420,7 +420,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) "fatura.pdf.exe" görünür; güvenli olması için PDF okuyucuyla açılmalıdır.
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Navigasyon uygulamasının konuma ihtiyacı vardır, ama yalnızca kullanılırken."}
+::: {.quiz-q data-id="BIT-91.3-104" data-answer="E" data-explain="Navigasyon uygulamasının konuma ihtiyacı vardır, ama yalnızca kullanılırken."}
 **4.** Bir navigasyon uygulaması için en uygun konum izni hangisidir?
 
 - A\) Her zaman
@@ -430,7 +430,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Yalnızca uygulamayı kullanırken
 :::
 
-::: {.quiz-q data-answer="A" data-explain="Daha az hedef alınmak, hiç hedef alınmamak demek değildir; güncelleme ve dikkat her sistemde gereklidir."}
+::: {.quiz-q data-id="BIT-91.3-105" data-answer="A" data-explain="Daha az hedef alınmak, hiç hedef alınmamak demek değildir; güncelleme ve dikkat her sistemde gereklidir."}
 **5.** Bir arkadaşın "Mac kullanıyorum, virüs bulaşmaz, güncelleme yapmama da gerek yok" diyor. En isabetli değerlendirme hangisidir?
 
 - A\) Yanlış; her işletim sistemi hedef olabilir ve güncellemeler açıkları kapatır.

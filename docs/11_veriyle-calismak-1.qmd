@@ -261,7 +261,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="A" data-explain="Her hücrede tek bir değer olmalı. 'LAB-2 / Bilgisayar' hücresi laboratuvar ve cihaz türü olmak üzere iki değişkeni bir arada tutar; ikisi ayrı sütunlara bölünmelidir."}
+::: {.quiz-q data-id="BIT-91.11-101" data-answer="A" data-explain="Her hücrede tek bir değer olmalı. 'LAB-2 / Bilgisayar' hücresi laboratuvar ve cihaz türü olmak üzere iki değişkeni bir arada tutar; ikisi ayrı sütunlara bölünmelidir."}
 **1.** Bir arıza tablosundaki "LAB-2 / Bilgisayar" hücresi düzenli verinin hangi kuralını bozar?
 
 - A\) Her hücrede tek bir değer olmalıdır.
@@ -271,7 +271,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Sayılar hücrenin sağına yaslanmalıdır.
 :::
 
-::: {.quiz-q data-answer="D" data-explain="Sola yaslanma ve köşedeki yeşil üçgen, değerin metin olarak saklandığını gösterir; TOPLA metni atlar. Biçim değiştirmek tek başına yetmez, değer sayıya dönüştürülmelidir."}
+::: {.quiz-q data-id="BIT-91.11-102" data-answer="D" data-explain="Sola yaslanma ve köşedeki yeşil üçgen, değerin metin olarak saklandığını gösterir; TOPLA metni atlar. Biçim değiştirmek tek başına yetmez, değer sayıya dönüştürülmelidir."}
 **2.** Bir sütundaki sayıların bir kısmı hücrenin soluna yaslanmış ve köşelerinde yeşil bir üçgen var; TOPLA işlevi bunları toplamıyor. En olası neden nedir?
 
 - A\) O hücrelere koşullu biçimlendirme uygulanmıştır.
@@ -281,7 +281,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Sayfanın bölmeleri dondurulmuş durumdadır.
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Yalnızca bir sütun sıralanırsa diğer sütunlar yerinde kalır ve her satırın bilgisi başka bir kayda karışır. Bütün tablo seçilmeli ya da program 'seçimi genişlet' diye sorduğunda kabul edilmelidir."}
+::: {.quiz-q data-id="BIT-91.11-103" data-answer="B" data-explain="Yalnızca bir sütun sıralanırsa diğer sütunlar yerinde kalır ve her satırın bilgisi başka bir kayda karışır. Bütün tablo seçilmeli ya da program 'seçimi genişlet' diye sorduğunda kabul edilmelidir."}
 **3.** Bir öğrenci 120 satırlık tabloda yalnızca "Tarih" sütununu seçip eskiden yeniye sıralıyor ve "Seçimi genişlet" sorusuna "hayır" diyor. Ne olur?
 
 - A\) Bütün satırlar tarihe göre doğru biçimde sıralanır; başka bir şey değişmez.
@@ -291,7 +291,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Tablodaki yinelenen kayıtlar kendiliğinden silinir.
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Açılır listeli veri doğrulama, yazım farklarını kaynağında önler. Diğer seçenekler hatayı girişte durdurmaz; yalnızca sonradan bulmaya ya da gizlemeye yarar."}
+::: {.quiz-q data-id="BIT-91.11-104" data-answer="E" data-explain="Açılır listeli veri doğrulama, yazım farklarını kaynağında önler. Diğer seçenekler hatayı girişte durdurmaz; yalnızca sonradan bulmaya ya da gizlemeye yarar."}
 **4.** Bir kayıt tablosunu on kişi dolduracak ve "Öncelik" sütununda "Y", "yüksek", "Yüksek " gibi farklı yazımlar oluşmasını istemiyorsun. Bunu en iyi hangisi önler?
 
 - A\) Her ay sonunda sütunu filtreleyip farklı yazımları elle düzeltmek
@@ -301,7 +301,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Sütuna yalnızca üç seçenekten oluşan açılır listeli veri doğrulaması koymak
 :::
 
-::: {.quiz-q data-answer="A" data-explain="Geçersiz bir değer tahminle düzeltilmez ve kayıt sessizce silinmez. Kayıt işaretlenir, kaynağına sorulur ve karar temizlik günlüğüne yazılır; böylece değişiklik izlenebilir kalır."}
+::: {.quiz-q data-id="BIT-91.11-105" data-answer="A" data-explain="Geçersiz bir değer tahminle düzeltilmez ve kayıt sessizce silinmez. Kayıt işaretlenir, kaynağına sorulur ve karar temizlik günlüğüne yazılır; böylece değişiklik izlenebilir kalır."}
 **5.** Temizlediğin tabloda bir kaydın tarihi "31.09.2026". Eylül 30 gündür. Hangisi en doğru yaklaşımdır?
 
 - A\) Kaydı işaretleyip kaynağına sormak, kararı temizlik günlüğüne yazmak

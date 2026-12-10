@@ -317,7 +317,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="A" data-explain="Halkalar dıştan içe: yapay zekâ, makine öğrenmesi, derin öğrenme. Her derin öğrenme modeli bir makine öğrenmesi modelidir; tersi her zaman doğru değildir."}
+::: {.quiz-q data-id="BIT-91.6-101" data-answer="A" data-explain="Halkalar dıştan içe: yapay zekâ, makine öğrenmesi, derin öğrenme. Her derin öğrenme modeli bir makine öğrenmesi modelidir; tersi her zaman doğru değildir."}
 **1.** Yapay zekâ, makine öğrenmesi ve derin öğrenme arasındaki ilişki için hangisi doğrudur?
 
 - A\) Derin öğrenme makine öğrenmesinin, makine öğrenmesi de yapay zekânın bir alt alanıdır.
@@ -327,7 +327,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Derin öğrenme yapay zekâdan tamamen ayrı bir alandır.
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Model, eğitiminin bittiği tarihten sonraki olayları kendiliğinden bilmez; internette arama yapabilen asistanlar bu açığı kısmen kapatır."}
+::: {.quiz-q data-id="BIT-91.6-102" data-answer="E" data-explain="Model, eğitiminin bittiği tarihten sonraki olayları kendiliğinden bilmez; internette arama yapabilen asistanlar bu açığı kısmen kapatır."}
 **2.** Bir dil modelinin "bilgi kesim tarihi" neyi anlatır?
 
 - A\) Modelin internet bağlantısının kesildiği ve güncel sayfalara artık ulaşamadığı tarihi
@@ -337,7 +337,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Modelin eğitim verisinin bittiği, sonrasını kendiliğinden bilmediği tarihi
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Doğru istemde dört öğe birlikte: rol (sınav koçu), bağlam (birinci sınıf, haftaya sınav), görev (beş alıştırma sorusu) ve biçim (cevaplar sonda, ayrı liste). Öbürlerinin her birinde bir öğe eksik: rol, bağlam, açık bir görev ya da biçim."}
+::: {.quiz-q data-id="BIT-91.6-103" data-answer="B" data-explain="Doğru istemde dört öğe birlikte: rol (sınav koçu), bağlam (birinci sınıf, haftaya sınav), görev (beş alıştırma sorusu) ve biçim (cevaplar sonda, ayrı liste). Öbürlerinin her birinde bir öğe eksik: rol, bağlam, açık bir görev ya da biçim."}
 **3.** Hangisi rol, bağlam, görev ve biçim öğelerinin hepsini içeren bir istemdir?
 
 - A\) "Birinci sınıf öğrencisiyim, haftaya ikili sayılardan sınavım var. Bana beş alıştırma sorusu hazırla."
@@ -347,7 +347,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) "Bir sınav koçu gibi davran ve bana yardımcı ol. İkili sayılardan beş alıştırma sorusu hazırla; cevapları en sonda, ayrı bir listede ver ve emin olmadığın bir şey varsa belirt."
 :::
 
-::: {.quiz-q data-answer="C" data-explain="Madde numarası ve içerik birincil kaynaktan, yani yönetmeliğin yayımlandığı resmî metinden doğrulanmalıdır; YZ'ye ya da başka bir YZ'ye sormak doğrulama değildir."}
+::: {.quiz-q data-id="BIT-91.6-104" data-answer="C" data-explain="Madde numarası ve içerik birincil kaynaktan, yani yönetmeliğin yayımlandığı resmî metinden doğrulanmalıdır; YZ'ye ya da başka bir YZ'ye sormak doğrulama değildir."}
 **4.** Bir YZ asistanı bir yönetmeliğin belirli bir maddesini numarasıyla birlikte aktardı. Ödevinde bu maddeyi kullanmadan önce ne yapmalısın?
 
 - A\) Asistana "Emin misin?" diye sorup "evet" derse kullanmak
@@ -357,7 +357,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Madde numarasını silip yalnızca içeriği kullanmak
 :::
 
-::: {.quiz-q data-answer="C" data-explain="YZ yasak değildir; ne için ve nerede kullanıldığı açıkça beyan edilmelidir. Genel bir ifade ya da hiç beyan etmemek yetmez."}
+::: {.quiz-q data-id="BIT-91.6-105" data-answer="C" data-explain="YZ yasak değildir; ne için ve nerede kullanıldığı açıkça beyan edilmelidir. Genel bir ifade ya da hiç beyan etmemek yetmez."}
 **5.** Bir öğrenci ödevinin planını YZ ile çıkarıyor, metni kendisi yazıyor, imla düzeltmesi için yine YZ kullanıyor ve kaynakları kendisi buluyor. En dürüst davranış hangisidir?
 
 - A\) YZ'yi yalnızca küçük işlerde kullandığı için beyanda hiçbir şey belirtmemek

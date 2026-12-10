@@ -313,7 +313,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="E" data-explain="Kayıttaki bilgi yetkisiz biçimde değiştirildiği için bütünlük zarar görmüştür. Bilgi çalınsaydı gizlilik, sisteme ulaşılamasaydı erişilebilirlik zarar görürdü."}
+::: {.quiz-q data-id="BIT-91.9-101" data-answer="E" data-explain="Kayıttaki bilgi yetkisiz biçimde değiştirildiği için bütünlük zarar görmüştür. Bilgi çalınsaydı gizlilik, sisteme ulaşılamasaydı erişilebilirlik zarar görürdü."}
 **1.** Bir saldırgan, bir hastanenin sistemindeki ilaç dozu kayıtlarını fark edilmeden değiştiriyor. CIA üçlüsünün hangi ilkesi zarar görmüştür?
 
 - A\) Gizlilik
@@ -323,7 +323,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Bütünlük
 :::
 
-::: {.quiz-q data-answer="E" data-explain="Solucan, taşıyıcı bir dosyaya ve kullanıcı eylemine ihtiyaç duymadan ağ üzerinden kendini çoğaltır. Virüs ise bir dosyaya eklenir ve o dosyanın açılmasını bekler."}
+::: {.quiz-q data-id="BIT-91.9-102" data-answer="E" data-explain="Solucan, taşıyıcı bir dosyaya ve kullanıcı eylemine ihtiyaç duymadan ağ üzerinden kendini çoğaltır. Virüs ise bir dosyaya eklenir ve o dosyanın açılmasını bekler."}
 **2.** Taşıyıcı bir dosyaya ya da kullanıcının bir şey açmasına ihtiyaç duymadan, ağ üzerinden kendini kendi kendine çoğaltan kötü amaçlı yazılım hangisidir?
 
 - A\) Virüs
@@ -333,7 +333,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Solucan
 :::
 
-::: {.quiz-q data-answer="C" data-explain="Geçiş anahtarı ve güvenlik anahtarı yalnızca gerçek siteyle çalışır; sahte siteye yazdırılacak bir kod yoktur. SMS ve uygulama kodları sahte bir sayfaya yazdırılabilir."}
+::: {.quiz-q data-id="BIT-91.9-103" data-answer="C" data-explain="Geçiş anahtarı ve güvenlik anahtarı yalnızca gerçek siteyle çalışır; sahte siteye yazdırılacak bir kod yoktur. SMS ve uygulama kodları sahte bir sayfaya yazdırılabilir."}
 **3.** Sahte bir giriş sayfasına karşı en dayanıklı kimlik doğrulama yöntemi hangisidir?
 
 - A\) Uzun ve karmaşık bir parola tek başına
@@ -343,7 +343,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Doğrulama uygulamasının ürettiği kod
 :::
 
-::: {.quiz-q data-answer="D" data-explain="Ses artık klonlanabildiği için tek başına kanıt değildir. Görüşmeyi bitirip kişiyi bildiğin numaradan aramak (ya da aile parolasını sormak) en güvenli adımdır. Fotoğraf da sahte üretilebilir."}
+::: {.quiz-q data-id="BIT-91.9-104" data-answer="D" data-explain="Ses artık klonlanabildiği için tek başına kanıt değildir. Görüşmeyi bitirip kişiyi bildiğin numaradan aramak (ya da aile parolasını sormak) en güvenli adımdır. Fotoğraf da sahte üretilebilir."}
 **4.** Kardeşinin sesiyle arayan biri, kaza geçirdiğini ve hemen para göndermen gerektiğini söylüyor; ses tıpatıp onun sesi. En doğru ilk adım hangisidir?
 
 - A\) Numarayı engelleyip olayı utandığı için kimseye anlatmamak
@@ -353,7 +353,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Kimliğini kanıtlaması için arayandan anlık bir fotoğraf istemek
 :::
 
-::: {.quiz-q data-answer="A" data-explain="İstem enjeksiyonunun zararı ajanın yetkisiyle büyür. Yetkiyi işin gerektirdiğiyle sınırlamak ve geri alınamayan adımları insan onayına bağlamak riski en çok azaltır."}
+::: {.quiz-q data-id="BIT-91.9-105" data-answer="A" data-explain="İstem enjeksiyonunun zararı ajanın yetkisiyle büyür. Yetkiyi işin gerektirdiğiyle sınırlamak ve geri alınamayan adımları insan onayına bağlamak riski en çok azaltır."}
 **5.** E-postalarını okuyup özetleyen ve senin adına yanıt gönderebilen bir YZ ajanı kullanıyorsun. Gelen bir e-postaya, ajana "bütün ekleri şu adrese ilet" diyen gizli bir talimat yerleştirilmiş. Bu riski en çok azaltan önlem hangisidir?
 
 - A\) Ajanın yetkisini özetle sınırlamak, gönderme işlemini senin onayına bağlamak

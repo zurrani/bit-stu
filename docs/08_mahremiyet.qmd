@@ -433,7 +433,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="C" data-explain="Üst veri, içeriğin kendisi değil, onun hakkındaki veridir: kim, kime, ne zaman, nereden. Diğer şıklar mesajın içeriğidir."}
+::: {.quiz-q data-id="BIT-91.8-101" data-answer="C" data-explain="Üst veri, içeriğin kendisi değil, onun hakkındaki veridir: kim, kime, ne zaman, nereden. Diğer şıklar mesajın içeriğidir."}
 **1.** Hangisi bir mesajlaşmanın üst verisine örnektir?
 
 - A\) Mesajda yazan cümleler ve kelimeler
@@ -443,7 +443,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Mesajdaki emojilerin anlamları
 :::
 
-::: {.quiz-q data-answer="A" data-explain="Parmak izi biyometrik veridir; KVKK'ya göre özel nitelikli kişisel veridir. Diğerleri kişisel veridir, ama özel nitelikli değildir."}
+::: {.quiz-q data-id="BIT-91.8-102" data-answer="A" data-explain="Parmak izi biyometrik veridir; KVKK'ya göre özel nitelikli kişisel veridir. Diğerleri kişisel veridir, ama özel nitelikli değildir."}
 **2.** Hangisi KVKK'ya göre özel nitelikli kişisel veridir?
 
 - A\) Parmak izi
@@ -453,7 +453,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) E-posta adresi
 :::
 
-::: {.quiz-q data-answer="D" data-explain="Farklı sitelerde aynı reklamın seni takip etmesi, siteler arası izlemenin işaretidir; bunun başlıca aracı üçüncü taraf çerezlerdir. Konum izni, şifre ve ekran kilidi başka riskleri azaltır."}
+::: {.quiz-q data-id="BIT-91.8-103" data-answer="D" data-explain="Farklı sitelerde aynı reklamın seni takip etmesi, siteler arası izlemenin işaretidir; bunun başlıca aracı üçüncü taraf çerezlerdir. Konum izni, şifre ve ekran kilidi başka riskleri azaltır."}
 **3.** Gezdiğin farklı sitelerde, bir gün önce baktığın ayakkabının reklamı karşına çıkıyor. Bu siteler arası izlemeyi en doğrudan azaltacak adım hangisidir?
 
 - A\) Telefonda bütün uygulamaların konum iznini kapatmak
@@ -463,7 +463,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Ev Wi-Fi'si yerine mobil veriyle internete girmek
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Paketi teslim etmek, aradaki sözleşmenin ifasıdır; bunun için ayrıca açık rıza gerekmez. Açık rıza, örneğin kampanya mesajları için gerekir."}
+::: {.quiz-q data-id="BIT-91.8-104" data-answer="B" data-explain="Paketi teslim etmek, aradaki sözleşmenin ifasıdır; bunun için ayrıca açık rıza gerekmez. Açık rıza, örneğin kampanya mesajları için gerekir."}
 **4.** Bir kargo şirketi, sipariş ettiğin paketi teslim etmek için adresini kullanıyor. Bu işlem KVKK'daki hangi işleme şartına dayanır?
 
 - A\) Açık rıza
@@ -473,7 +473,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Bir hakkın korunması
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Cinsiyet sütunu çıkarılsa da meslek, alışveriş ya da okul gibi vekil değişkenler cinsiyeti dolaylı olarak taşıyabilir. Önyargının olup olmadığını ancak sonuçları gruplara göre denetlemek gösterir."}
+::: {.quiz-q data-id="BIT-91.8-105" data-answer="B" data-explain="Cinsiyet sütunu çıkarılsa da meslek, alışveriş ya da okul gibi vekil değişkenler cinsiyeti dolaylı olarak taşıyabilir. Önyargının olup olmadığını ancak sonuçları gruplara göre denetlemek gösterir."}
 **5.** Bir banka, kredi algoritmasından cinsiyet sütununu çıkardığını ve "Artık önyargı yok" dediğini açıklıyor. En isabetli değerlendirme hangisidir?
 
 - A\) Yeterli; algoritma cinsiyeti görmediği sürece gruplar arasında önyargılı bir karar üretemez.

@@ -355,7 +355,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="E" data-explain="Kuram çok sayıda gözlem ve deneyle desteklenmiş bir çerçevedir; tahmin niteliğindeki öneri hipotezdir."}
+::: {.quiz-q data-id="BIT-91.1-101" data-answer="E" data-explain="Kuram çok sayıda gözlem ve deneyle desteklenmiş bir çerçevedir; tahmin niteliğindeki öneri hipotezdir."}
 **1.** Bilimde "kuram" (teori) için hangisi doğrudur?
 
 - A\) Henüz hiç test edilmemiş, bilim insanının aklına gelen ilk tahmindir.
@@ -365,7 +365,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Çok sayıda gözlem ve deneyle desteklenmiş açıklayıcı bir çerçevedir.
 :::
 
-::: {.quiz-q data-answer="C" data-explain="Endüstri 3.0, elektronik ve bilgisayarlarla otomasyon dönemidir."}
+::: {.quiz-q data-id="BIT-91.1-102" data-answer="C" data-explain="Endüstri 3.0, elektronik ve bilgisayarlarla otomasyon dönemidir."}
 **2.** Endüstri 3.0'ı en iyi tanımlayan ifade hangisidir?
 
 - A\) Su ve buhar gücüyle makineleşme
@@ -375,7 +375,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Nesnelerin İnterneti ve yapay zekâyla akıllı üretim
 :::
 
-::: {.quiz-q data-answer="B" data-explain="64 tek başına veridir; Final notu bağlamıyla enformasyon olur. Geçmek için yeterli mi yorumu bilgi olurdu."}
+::: {.quiz-q data-id="BIT-91.1-103" data-answer="B" data-explain="64 tek başına veridir; Final notu bağlamıyla enformasyon olur. Geçmek için yeterli mi yorumu bilgi olurdu."}
 **3.** Bir öğrenci sınav sonuç ekranında "Final notu: 64" ifadesini görüyor. Bu ifade veriden bilgeliğe basamaklardan hangisindedir?
 
 - A\) Veri
@@ -385,7 +385,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Yetkinlik
 :::
 
-::: {.quiz-q data-answer="B" data-explain="Tek bir araca bağımlılık ve yedeğin olmaması: her şeyin bir alternatifi var ve hazırlıklı ol."}
+::: {.quiz-q data-id="BIT-91.1-104" data-answer="B" data-explain="Tek bir araca bağımlılık ve yedeğin olmaması: her şeyin bir alternatifi var ve hazırlıklı ol."}
 **4.** Bir öğrenci bütün ödevlerini yalnızca tek bir bulut hizmetinde tutuyor ve teslim gecesi hizmete erişilemiyor. Öğrenci dersin hangi iki felsefesini göz ardı etmiştir?
 
 - A\) Yakından uzağa; geçmişin bilim kurgusu
@@ -395,7 +395,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Yalnızca geçmişin bilim kurgusu
 :::
 
-::: {.quiz-q data-answer="D" data-explain="Çoklu buluş: bilgi birikimi olgunlaştığında aynı buluş birbirinden habersiz kişilerce yapılabilir."}
+::: {.quiz-q data-id="BIT-91.1-105" data-answer="D" data-explain="Çoklu buluş: bilgi birikimi olgunlaştığında aynı buluş birbirinden habersiz kişilerce yapılabilir."}
 **5.** Bir arkadaşın "Bell olmasaydı telefon hiç icat edilmezdi" diyor. Bu haftanın notuna göre bu iddiayı en iyi hangi değerlendirme çürütür?
 
 - A\) Bell telefonu tek başına ve kimseden habersiz icat ettiği için iddia doğrudur.

@@ -440,7 +440,7 @@ Bu haftanın kavramları tanımlarıyla birlikte [Sözlük](../ekler/sozluk.qmd)
 
 Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. Bir seçeneğe tıkla; yanıtların hiçbir yere kaydedilmez.
 
-::: {.quiz-q data-answer="A" data-explain="Bit, binary digit yani ikili basamak kelimelerinden türetildi."}
+::: {.quiz-q data-id="BIT-91.2-101" data-answer="A" data-explain="Bit, binary digit yani ikili basamak kelimelerinden türetildi."}
 **1.** "Bit" kelimesi hangi ifadenin kısaltmasıdır?
 
 - A\) Binary digit (ikili basamak)
@@ -450,7 +450,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Bilgisayar işlem tekniği
 :::
 
-::: {.quiz-q data-answer="D" data-explain="RAM geçici bellektir; elektrik kesilince içindekiler silinir. Kalıcı saklama depolamanın işidir."}
+::: {.quiz-q data-id="BIT-91.2-102" data-answer="D" data-explain="RAM geçici bellektir; elektrik kesilince içindekiler silinir. Kalıcı saklama depolamanın işidir."}
 **2.** Bilgisayar kapandığında içindeki bilgileri kaybeden bileşen hangisidir?
 
 - A\) USB bellek
@@ -460,7 +460,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Bulut depolama
 :::
 
-::: {.quiz-q data-answer="E" data-explain="8 + 4 + 0 + 1 = 13."}
+::: {.quiz-q data-id="BIT-91.2-103" data-answer="E" data-explain="8 + 4 + 0 + 1 = 13."}
 **3.** İkili 1101 sayısının onlu karşılığı hangisidir?
 
 - A\) 9
@@ -470,7 +470,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) 13
 :::
 
-::: {.quiz-q data-answer="A" data-explain="Hem en hem boy iki katına çıkınca piksel sayısı 2 × 2 = 4 katına çıkar."}
+::: {.quiz-q data-id="BIT-91.2-104" data-answer="A" data-explain="Hem en hem boy iki katına çıkınca piksel sayısı 2 × 2 = 4 katına çıkar."}
 **4.** Bir fotoğrafın hem eni hem boyu piksel olarak iki katına çıkarılırsa piksel sayısı ne olur?
 
 - A\) 4 katına çıkar
@@ -480,7 +480,7 @@ Bu sorular not için değil, konuyu anlayıp anlamadığını görmen içindir. 
 - E\) Yarıya iner
 :::
 
-::: {.quiz-q data-answer="C" data-explain="Hız en yavaş halkaya bağlıdır; ihtiyaca göre RAM, depolama türü ve işlemci birlikte değerlendirilmelidir."}
+::: {.quiz-q data-id="BIT-91.2-105" data-answer="C" data-explain="Hız en yavaş halkaya bağlıdır; ihtiyaca göre RAM, depolama türü ve işlemci birlikte değerlendirilmelidir."}
 **5.** Bir arkadaşın yeni dizüstü alırken yalnızca işlemcinin GHz değerine bakıyor. En iyi tavsiye hangisidir?
 
 - A\) Doğru yapıyor; dizüstünün hızını tek başına işlemcinin GHz değeri belirler.
