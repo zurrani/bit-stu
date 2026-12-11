@@ -43,7 +43,7 @@ Bu haftanın yolu dört adımdır:
 | Görsel | Cevabı en açık gösteren grafiği seçersin | Grafik |
 | Yorum | Bulguyu sayıyla ve anlamıyla bir iki cümlede yazarsın | Kendi cümlelerin |
 
-Geçen haftaki düzenli veri bu yolun zeminidir. Birleştirilmiş hücreler, metin olarak saklanan sayılar ve yazım farkları burada sessiz hatalara dönüşür: "Bilgisayar" ile "bilgisayar" iki ayrı tür sayılır, "12 saat" ortalamaya girmez.
+Geçen haftaki düzenli veri bu yolun zeminidir. Birleştirilmiş hücreler, metin olarak saklanan sayılar ve yazım farkları burada sessiz hatalara dönüşür: "Bilgisayar" ile "Bilgisayarlar" iki ayrı tür sayılır, "12 saat" ortalamaya girmez.
 
 ## 2. Formülün yapısı
 
@@ -153,7 +153,7 @@ Her soru için ayrı ayrı EĞERSAY yazmak zahmetlidir. **Özet tablo** (pivot t
 
 Böylece "Hangi laboratuvarda hangi ay kaç arıza oldu?" sorusunun cevabını birkaç saniyede bir çapraz tablo olarak görürsün. Değerler kutusundaki bir alana tıklayıp **Değer Alanı Ayarları**'ndan sayma, toplama ya da ortalama arasında geçiş yapabilirsin. Satırları sürükleyip yer değiştirdiğinde aynı veriye başka bir açıdan bakarsın; bu yüzden özet tablo, veriyi tanımanın en hızlı yoludur.
 
-İki şeyi unutma. Özet tablo kaynak veri değişince kendiliğinden güncellenmez; **Yenile** demen gerekir. Kaynak bir tablo nesnesiyse (Hafta 11) yeni eklenen satırlar da kapsanır; düz bir aralıksa yeni satırlar dışarıda kalabilir. Ve özet tablo, verideki yazım farklarını düzeltmez: "Bilgisayar" ve "bilgisayar" iki ayrı satır olarak görünür.
+İki şeyi unutma. Özet tablo kaynak veri değişince kendiliğinden güncellenmez; **Yenile** demen gerekir. Kaynak bir tablo nesnesiyse (Hafta 11) yeni eklenen satırlar da kapsanır; düz bir aralıksa yeni satırlar dışarıda kalabilir. Ve özet tablo, verideki yazım farklarını düzeltmez: "Bilgisayar" ve "Bilgisayarlar" iki ayrı satır olarak görünür.
 
 ## 6. Doğru grafiği seçmek
 
